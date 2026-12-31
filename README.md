@@ -2,7 +2,7 @@
 
 ## Problem Statement
 
-* The problem in this statement was related to a fictional company called Northstar Medical Group. They are a fast growing company who delegated their Lifecycle workflow to a third-party MSp, in the beginning this was fine. But as the grow the issues began to show. They had no RBAC policy in place. Users were assigned access AD-HOC. There was NO Audit trails. And HIPPA Risks.
+* The problem in this statement was related to a fictional company called Northstar Medical Group. They are a fast growing company who delegated their Lifecycle workflow to a third-party MSP, in the beginning this was fine. But as they grew the issues began to show. They had no RBAC policy in place. Users were assigned access AD-HOC. There were NO Audit trails, And HIPPA Risks.
 
 ## Solution Overview
 
